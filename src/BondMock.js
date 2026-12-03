@@ -11,6 +11,12 @@ export class BondMock {
     this.base2 = base2;
   }
 
+  length = 100;
+
+  closestPoint(point) {
+    return { x: 0, y: 0, direction: 0, length: this.length / 2 };
+  }
+
   atLength(length) {
     return { x: 0, y: 0, direction: 0 };
   }
